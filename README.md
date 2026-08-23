@@ -1,5 +1,5 @@
 # psse_subsystem_info
-More easily pull subsystem information from a subsystem defined in PSSE
+More easily pull subsystem information from a subsystem defined in PSS®E
 
 This code is useful for stitching together PSS®E data retrieval API function
 return data into a single data structure. 
