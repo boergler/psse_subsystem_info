@@ -3,9 +3,9 @@ import psspy
 
 from subsystem_info import subsystem_info
 
-case_file = r'C:\gdata\TPL-001\2026\3_Dynamics\4_Study2\P1\2026TPL-DS35-RED-FINAL-27L\2026TPL-DS35-RED-FINAL-27L.sav'
+case_file = r'C:\data\<your case file>.sav'
 no_of_buses = 150000
-area = 524
+area = int(<your area>) 
 subsystem_id = 0
 
 psspy.psseinit(no_of_buses)
